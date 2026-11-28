@@ -1,0 +1,22 @@
+{
+  "wheel_id": 995,
+  "structure": "umbrella",
+  "slug": "newcastlehomeloanbroker-110",
+  "project": "home-loan-brokers-newcastle-myths-88d3546d2e9fe46ab3ee7e88fdcd4",
+  "parent_t1_ref": "newcastlehomeloanbroker-154",
+  "node_role": "feeder",
+  "money_target": "newcastlehomeloanbroker.com.au",
+  "primary_kw": "home loan brokers newcastle myths",
+  "intended_url": "http://home-loan-brokers-newcastle-myths-88d3546d2e9fe46ab3ee7e88fdcd4.s3-website-ap-southeast-2.amazonaws.com/index.html",
+  "tier": "T2",
+  "writeback_nonce": "0d9de9a050d563f6",
+  "links": [
+    {
+      "target_url": "https://sites-e470-2.web.app/home-loan-brokers-newcastle-planning-guide-04e6f21718051981c11b/",
+      "anchor": "a guide to home loan brokers newcastle planning guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
